@@ -1,1 +1,1 @@
-Welcome to the L3 wiki!
+Välkommen till L3 wiki!
