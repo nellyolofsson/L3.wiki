@@ -3,7 +3,7 @@
 ### Test #7
 
  1. Starta applikationen skriv npm run dev i terminalen
- 2. Tryck på länken ex: http://localhost:3000/ i terminalen
+ 2. Tryck på länken ex: http://localhost:5000/ i terminalen
  3. Klicka på "elpriser senaste 30 dagarna"
  4. Välj region
  5. Kontrollera att de senaste 30 dagarna visas i en graf för vald region
