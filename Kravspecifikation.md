@@ -4,15 +4,15 @@ Här är alla krav för applikationen:
 Funktionella krav:  
 | Krav | Beskriver                                                          | Status |
 | ---- | ------------------------------------------------------------------- | --------- |
-| 1    | Användaren ska kunna se elpriser för idag  [https://github.com/nellyolofsson/L3/issues/1]                        |  Färdig |
-| 2    | Användaren ska kunna se beräknade elpriser för idag   [https://github.com/nellyolofsson/L3/issues/2]              |  Färdig |
-| 3    | Användaren ska kunna se elpriser i en tabell  [https://github.com/nellyolofsson/L3/issues/3]                 |  Färdig |
-| 4    | Användaren ska kunna se elpriser i en graf    [https://github.com/nellyolofsson/L3/issues/4]                     |  Färdig |
-| 5    | Användaren ska kunna välja elpriser för olika regioner [https://github.com/nellyolofsson/L3/issues/5]            |  Färdig |
-| 6    | Användaren ska kunna se de senaste 30 dagarna/ i genomsnitt pris [https://github.com/nellyolofsson/L3/issues/6]  | Färdig  |
-| 7    | Användaren ska kunna se de senaste 30 dagarna i en graf   [https://github.com/nellyolofsson/L3/issues/7]         |  Färdig |
-| 8    | Användaren ska kunna se de senaste 30 dagarna i en tabell  [https://github.com/nellyolofsson/L3/issues/8]         |  Färdig |
-| 9    | Användaren ska kunna välja de senaste 30 dagarna för olika regioner [https://github.com/nellyolofsson/L3/issues/9] |  Färdig |
+| 1    | Användaren ska kunna se elpriser för idag                       |  Färdig |
+| 2    | Användaren ska kunna se beräknade elpriser för idag               |  Färdig |
+| 3    | Användaren ska kunna se elpriser i en tabell                 |  Färdig |
+| 4    | Användaren ska kunna se elpriser i en graf                        |  Färdig |
+| 5    | Användaren ska kunna välja elpriser för olika regioner            |  Färdig |
+| 6    | Användaren ska kunna se de senaste 30 dagarna/ i genomsnitt pris   | Färdig  |
+| 7    | Användaren ska kunna se de senaste 30 dagarna i en graf          |  Färdig |
+| 8    | Användaren ska kunna se de senaste 30 dagarna i en tabell          |  Färdig |
+| 9    | Användaren ska kunna välja de senaste 30 dagarna för olika regioner  |  Färdig |
 |      |                                                                     |         |
 
 
