@@ -3,7 +3,7 @@ Användaren ska kunna se beräknade elpriser för idag #2
 #### Test #2
 
 1. Starta applikationen skriv npm run dev i terminalen
-2. Tryck på länken ex: http://localhost:3000/ i terminalen
+2. Tryck på länken ex: http://localhost:5000/ i terminalen
 2. Klicka på "elpriser just nu"
 3. Välj region
 4. Kontrollera att beräknade elpriser visas för vald region
