@@ -12,7 +12,7 @@ Funktionella krav:
 | 6    | Användaren ska kunna se de senaste 30 dagarna/ i genomsnitt pris   | Färdig  |
 | 7    | Användaren ska kunna se de senaste 30 dagarna i en graf          |  Färdig |
 | 8    | Användaren ska kunna se de senaste 30 dagarna i en tabell          |  Färdig |
-| 9    | Användaren ska kunna välja de senaste 30 dagarna för olika regioner   |  Färdig |
+| 9    | Användaren ska kunna välja de senaste 30 dagarna för olika regioner    |  Färdig |
 |      |                                                                     |         |
 
 
