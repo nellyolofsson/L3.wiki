@@ -1,5 +1,6 @@
 ## Kravspecifikation
 Här är alla krav för applikationen: 
+
 [https://github.com/nellyolofsson/L3/issues/1](https://github.com/nellyolofsson/L3/issues/1)
 
 [https://github.com/nellyolofsson/L3/issues/2](https://github.com/nellyolofsson/L3/issues/2)
@@ -13,6 +14,8 @@ Här är alla krav för applikationen:
 [https://github.com/nellyolofsson/L3/issues/6](https://github.com/nellyolofsson/L3/issues/6)
 
 [https://github.com/nellyolofsson/L3/issues/7](https://github.com/nellyolofsson/L3/issues/7)
+
+[https://github.com/nellyolofsson/L3/issues/8](https://github.com/nellyolofsson/L3/issues/8)
 
 [https://github.com/nellyolofsson/L3/issues/9](https://github.com/nellyolofsson/L3/issues/9)
 
