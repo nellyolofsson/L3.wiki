@@ -22,7 +22,7 @@ Flexibilitet och användarvänlighet är viktigt för applikationen.
 ######  Teknologier
 Applikationen kommer att använda sig av HTML, CSS, JavaScript, Node.js, Express.js, Chart.js, swedish-electricity-prices-region.
 
-### Integrationer
+######  Integrationer
 Applikationen kommer att använda sig av swedish-electricity-prices-region för att hämta elpriser för olika regioner i Sverige.
 Applikationen kommer att använda sig av Chart.js för att visa elpriser i en graf.
 Applikationen kommer att använda sig av Node.js och Express.js för att skapa en server.
