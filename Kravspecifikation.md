@@ -2,18 +2,18 @@
 Här är alla krav för applikationen: 
 
 Funktionella krav:  
-| Krav | Beskriver                                                         | Prioritet | Status |
-| ---- | ------------------------------------------------------------------- | --------- | ------ |
-| 1    | Användaren ska kunna se elpriser för idag                           |           | Färdig |
-| 2    | Användaren ska kunna se beräknade elpriser för idag                 |           | Färdig |
-| 3    | Användaren ska kunna se elpriser i en tabell                        |           | Färdig |
-| 4    | Användaren ska kunna se elpriser i en graf                          |           | Färdig |
-| 5    | Användaren ska kunna välja elpriser för olika regioner              |           | Färdig |
-| 6    | Användaren ska kunna se de senaste 30 dagarna/ i genomsnitt pris     |           | Färdig |
-| 7    | Användaren ska kunna se de senaste 30 dagarna i en graf             |           | Färdig |
-| 8    | Användaren ska kunna se de senaste 30 dagarna i en tabell           |           | Färdig |
-| 9    | Användaren ska kunna välja de senaste 30 dagarna för olika regioner |           | Färdig |
-|      |                                                                     |           |        |
+| Krav | Beskriver                                                          | Status |
+| ---- | ------------------------------------------------------------------- | --------- |
+| 1    | Användaren ska kunna se elpriser för idag                           |  Färdig |
+| 2    | Användaren ska kunna se beräknade elpriser för idag                 |  Färdig |
+| 3    | Användaren ska kunna se elpriser i en tabell                        |  Färdig |
+| 4    | Användaren ska kunna se elpriser i en graf                          |  Färdig |
+| 5    | Användaren ska kunna välja elpriser för olika regioner              |  Färdig |
+| 6    | Användaren ska kunna se de senaste 30 dagarna/ i genomsnitt pris    | Färdig  |
+| 7    | Användaren ska kunna se de senaste 30 dagarna i en graf             |  Färdig |
+| 8    | Användaren ska kunna se de senaste 30 dagarna i en tabell           |  Färdig |
+| 9    | Användaren ska kunna välja de senaste 30 dagarna för olika regioner |  Färdig |
+|      |                                                                     |         |
 
 
 Icke funktionella krav:
